@@ -103,10 +103,15 @@ input,select,textarea {
 }
 .category {
   text-align:center;
-  color:var(--gold);
-  cursor:pointer;
-  font-weight:bold;
-}
+color:var(--gold);
+cursor:pointer;
+font-weight:bold;
+padding:18px 12px;
+border:1px solid rgba(212,175,55,0.35);
+border-radius:12px;
+background:linear-gradient(145deg,#191919,#101010);
+transition:0.3s ease;
+  
 .category:hover {border-color:var(--gold)}
 .product {
   display:flex;
