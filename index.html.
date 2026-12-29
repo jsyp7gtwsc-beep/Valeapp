@@ -1,73 +1,108 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Vale App</title>
+
 <style>
 * { box-sizing: border-box; }
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
   background: #f7f5f0;
   color: #171717;
 }
+
 header {
   background: #111;
   color: #d4af37;
-  padding: 24px 18px;
   text-align: center;
+  padding: 35px 15px;
 }
-header h1 { margin: 0; font-size: 30px; }
-header p { color: white; margin-bottom: 0; }
-main { padding: 20px; max-width: 700px; margin: auto; }
+
+header h1 {
+  font-size: 34px;
+  margin: 0;
+}
+
+header p {
+  color: white;
+}
+
+main {
+  padding: 20px;
+  max-width: 700px;
+  margin: auto;
+}
+
 input {
   width: 100%;
-  padding: 14px;
-  border: 1px solid #ddd;
-  border-radius: 9px;
-  margin: 12px 0;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
   font-size: 16px;
 }
-h2 { color: #98751b; }
+
+h2 {
+  color: #98751b;
+  margin-top: 30px;
+}
+
 .categories {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 12px;
 }
+
 .category {
   background: white;
-  padding: 20px 10px;
-  text-align: center;
+  padding: 25px 10px;
   border-radius: 12px;
+  text-align: center;
   border: 1px solid #e5dfce;
+  font-weight: bold;
 }
+
 footer {
   text-align: center;
   padding: 25px;
-  color: #777;
+  background: #111;
+  color: #d4af37;
 }
 </style>
 </head>
+
 <body>
+
 <header>
-  <h1>VALE APP</h1>
-  <p>Encontre tudo em um só lugar.</p>
+<h1>VALE APP</h1>
+<p>Encontre tudo em um só lugar!</p>
 </header>
+
 <main>
-  <input type="search" placeholder="O que você procura?">
-  <h2>Categorias</h2>
-  <section class="categories">
-    <div class="category">🛍️ Moda</div>
-    <div class="category">📱 Eletrônicos</div>
-    <div class="category">🍔 Alimentação</div>
-    <div class="category">🏠 Casa</div>
-    <div class="category">💄 Beleza</div>
-    <div class="category">📚 Livros</div>
-  </section>
-  <h2>Bem-vindo ao Vale App!</h2>
-  <p>Uma plataforma para conectar clientes e comerciantes de todo o Brasil.</p>
+<input type="search" placeholder="O que você procura?">
+
+<h2>Explore as categorias</h2>
+
+<div class="categories">
+<div class="category">🛍️ Moda</div>
+<div class="category">📱 Eletrônicos</div>
+<div class="category">🍔 Alimentação</div>
+<div class="category">🏠 Casa</div>
+<div class="category">💄 Beleza</div>
+<div class="category">📚 Livros</div>
+</div>
+
+<h2>Bem-vindo ao Vale App!</h2>
+<p>Conectando clientes e comerciantes de todo o Brasil.</p>
 </main>
-<footer>VALE APP • Compras e negócios em um só lugar</footer>
+
+<footer>
+VALE APP • Compras e negócios em um só lugar
+</footer>
+
 </body>
 </html>
