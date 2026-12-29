@@ -1,2 +1,116 @@
 # Valeapp
 Plataforma de vendas que conecte clientes e comerciantes de todo Brasil 
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VALE APP</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #101010;
+      color: white;
+    }
+
+    header {
+      background: #000;
+      padding: 25px 15px;
+      text-align: center;
+      border-bottom: 2px solid #d4af37;
+    }
+
+    header h1 {
+      color: #d4af37;
+      font-size: 32px;
+      margin: 0;
+      letter-spacing: 3px;
+    }
+
+    header p {
+      color: #ddd;
+    }
+
+    .busca {
+      padding: 25px 15px;
+      text-align: center;
+    }
+
+    .busca input {
+      width: 100%;
+      max-width: 450px;
+      padding: 15px;
+      border-radius: 8px;
+      border: 1px solid #d4af37;
+      font-size: 16px;
+    }
+
+    h2 {
+      color: #d4af37;
+      text-align: center;
+    }
+
+    .categorias {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      padding: 20px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .categoria {
+      background: #202020;
+      border: 1px solid #d4af37;
+      border-radius: 12px;
+      padding: 25px 10px;
+      text-align: center;
+      font-size: 17px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #d4af37;
+      border-top: 1px solid #d4af37;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>VALE APP</h1>
+    <p>Um só lugar para encontrar tudo!</p>
+  </header>
+
+  <section class="busca">
+    <input type="text" placeholder="O que você está procurando?">
+  </section>
+
+  <h2>Explore nossas categorias</h2>
+
+  <section class="categorias">
+    <div class="categoria">Moda</div>
+    <div class="categoria">Eletrônicos</div>
+    <div class="categoria">Alimentação</div>
+    <div class="categoria">Casa</div>
+    <div class="categoria">Beleza</div>
+    <div class="categoria">Livros</div>
+  </section>
+
+  <footer>
+    VALE APP © 2026
+    <p>Conectando clientes e comerciantes.</p>
+  </footer>
+
+</body>
+</html>
