@@ -109,63 +109,7 @@ Plataforma de vendas que conecte clientes e comerciantes de todo Brasil
 
   <footer>
     VALE APP © 2026
-    <p>Conectando clientes e comerciantes.</p>
-  </footer>
-
-</body>
-</html>
-
-
-.cadastro {
-  background: #1c1c1c;
-  margin: 20px;
-  padding: 20px;
-  border: 1px solid #d4af37;
-  border-radius: 12px;
-}
-
-button {
-  width: 100%;
-  padding: 14px;
-  background: #d4af37;
-  color: #000;
-  border: none;
-  border-radius: 7px;
-  font-weight: bold;
-  font-size: 16px;
-  cursor: pointer;
-}
-
-footer {
-  text-align: center;
-  padding: 25px;
-  color: #d4af37;
-}
-</style>
-</head>
-
-<body>
-
-<header>
-  <h1>VALE APP</h1>
-  <p>Um só lugar para encontrar tudo!</p>
-</header>
-
-<section class="busca">
-  <input type="search" placeholder="O que você está procurando?">
-</section>
-
-<h2>Explore nossas categorias</h2>
-
-<section class="categorias">
-  <div class="categoria">Moda</div>
-  <div class="categoria">Eletrônicos</div>
-  <div class="categoria">Alimentação</div>
-  <div class="categoria">Casa</div>
-  <div class="categoria">Beleza</div>
-  <div class="categoria">Livros</div>
-</section>
-
+    <p>Conectando clientes e comerciantes.<
 <h2>Seja um parceiro VALE APP</h2>
 
 <section class="cadastro">
