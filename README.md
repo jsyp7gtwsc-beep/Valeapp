@@ -41,12 +41,13 @@ nav {
   background:#151515;
 }
 button {
-  cursor:pointer;
-  border:0;
-  border-radius:7px;
-  padding:12px 16px;
-  font-weight:bold;
-}
+cursor:pointer;
+border:1px solid #d4af37;
+border-radius:10px;
+padding:13px 20px;
+font-weight:bold;
+transition:0.3s ease;
+box-shadow:0 3px 10px rgba(212,175,55,0.15);
 nav button {
   background:#292929;
   color:white;
